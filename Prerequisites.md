@@ -4,7 +4,7 @@
 2. Copy and paste the following three lines into the Command Prompt and hit `Enter` key
 
 ```sh
-powershell -command Invoke-WebRequest https://github.com/Root-Engineered/FileManager/releases/latest/download/Utils.zip -OutFile "%temp%\Utils.zip"
+powershell -command Invoke-WebRequest https://github.com/engineered-in/FileManager/releases/latest/download/Utils.zip -OutFile "%temp%\Utils.zip"
 powershell -command Expand-Archive "%temp%\Utils.zip" -DestinationPath "%localappdata%"
 %localappdata%/Utils/du.exe
 ```
