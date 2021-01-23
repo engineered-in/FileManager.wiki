@@ -5,8 +5,9 @@
 
 ```sh
 powershell -command Invoke-WebRequest https://github.com/engineered-in/FileManager/releases/latest/download/Utils.zip -OutFile "%temp%\Utils.zip"
-powershell -command Expand-Archive "%temp%\Utils.zip" -DestinationPath "%localappdata%"
+powershell -command Expand-Archive "%temp%\Utils.zip" -DestinationPath "%localappdata%" -Force
 %localappdata%/Utils/du.exe
+echo "FileManager > Prerequisite Setup Successful! > ☺" & timeout 5 > NUL & exit
 ```
 3. Accept the terms for du.exe (Disk Usage)
 
